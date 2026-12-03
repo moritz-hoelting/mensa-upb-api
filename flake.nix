@@ -2,7 +2,7 @@
   description = "Mensa UPB scraper and API";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
   };
 
   outputs =

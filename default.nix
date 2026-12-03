@@ -1,8 +1,16 @@
-{ lib, rustPlatform }:
+{ lib, rustPlatform, pkgs, ... }:
 rustPlatform.buildRustPackage {
   name = "mensa-upb-api";
   src = ./.;
   cargoLock.lockFile = ./Cargo.lock;
+
+  nativeBuildInputs = with pkgs; [
+    pkg-config
+  ];
+
+  buildInputs = with pkgs; [
+    zstd
+  ];
 
   meta = {
     mainProgram = "mensa-upb-api";
